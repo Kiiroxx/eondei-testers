@@ -214,5 +214,23 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "camila",
+    "platform": "web",
+    "profile": "Camila, 24, diseñadora en Santiago de Chile. Usa un iPhone chico con una mano en el metro. Sabe que calza CL 38 y compara precios antes de comprar.",
+    "goal": "Encontrar las Adidas Samba en su talla CL 38 al precio más bajo, saber en qué tienda comprarlas y llegar al botón para comprar.",
+    "locale": "es-CL",
+    "geo": [-33.4489, -70.6693],
+    "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
+  },
+  {
+    "id": "jorge",
+    "platform": "web",
+    "profile": "Don Jorge, 58, contador en Concepción. Poca práctica con el celular, lee despacio y desconfía de lo que no entiende. Calza CL 42.",
+    "goal": "Sin saber qué modelo quiere, encontrar zapatillas para correr de menos de $60.000 en su talla y entender dónde comprarlas y si llegan a Concepción.",
+    "locale": "es-CL",
+    "geo": [-36.827, -73.0503],
+    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light"}
   }
 ]
