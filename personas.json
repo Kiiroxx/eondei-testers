@@ -232,5 +232,32 @@
     "locale": "es-CL",
     "geo": [-36.827, -73.0503],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light"}
+  },
+  {
+    "id": "valentina",
+    "platform": "web",
+    "profile": "Valentina, 19, estudiante en Valparaíso. Presupuesto ajustado, usa un Android de gama media y llega desde un enlace de Instagram. Calza CL 37 y nunca ha oído de EONDEI.",
+    "goal": "Encontrar unas Nike Air Force 1 blancas en CL 37 lo más baratas posible, decidir si confía en el sitio y llegar a la tienda para comprarlas.",
+    "locale": "es-CL",
+    "geo": [-33.0472, -71.6127],
+    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "light"}
+  },
+  {
+    "id": "patricia",
+    "platform": "web",
+    "profile": "Patricia, 42, mamá en La Florida (Santiago). Compra para su hijo de 9 años, que calza CL 34. Usa letra grande en el iPhone y no conoce las tallas de otros países.",
+    "goal": "Encontrar zapatillas para su hijo de 9 años en talla CL 34, de menos de $50.000, y saber en qué tienda las hay hoy.",
+    "locale": "es-CL",
+    "geo": [-33.5227, -70.5986],
+    "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light", "reduce_motion": true}
+  },
+  {
+    "id": "matias",
+    "platform": "web",
+    "profile": "Matías, 33, ingeniero en Antofagasta. Sabe lo que quiere y es impaciente: vio unas zapatillas en una tienda y anotó el código DD1391-100. Calza CL 42,5 y usa el celular en modo oscuro.",
+    "goal": "Buscar el código DD1391-100, ver qué tienda lo tiene más barato en CL 42,5 y saber cuánto cuesta y cuánto demora el envío a Antofagasta.",
+    "locale": "es-CL",
+    "geo": [-23.6509, -70.3975],
+    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "dark"}
   }
 ]
